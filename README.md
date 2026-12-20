@@ -18,6 +18,14 @@ Interactive Java learning practicals by Santosh Bishoyi. Change inputs and explo
 - [Play Matrix Trace Calculator](https://bishoyisantosh.github.io/daily-programs/2026-12-19/java-matrix-trace.html) — Add the main diagonal of a two-by-two matrix. · [Java source](src/2026-12-19/java-matrix-trace/Main.java)
 - [Play Queue Service Simulator](https://bishoyisantosh.github.io/daily-programs/2026-12-19/java-queue-service.html) — Track how many requests remain after serving a limited batch. · [Java source](src/2026-12-19/java-queue-service/Main.java)
 
+## 20 December 2026
+
+- [Play Binary Search Desk](https://bishoyisantosh.github.io/daily-programs/2026-12-20/java-binary-search.html) — Find a target in a sorted array using repeated halving. · [Java source](src/2026-12-20/java-binary-search/Main.java)
+- [Play Insertion Sort Bench](https://bishoyisantosh.github.io/daily-programs/2026-12-20/java-insertion-sort.html) — Insert each number into its correct position in a small array. · [Java source](src/2026-12-20/java-insertion-sort/Main.java)
+- [Play Euclid GCD Explorer](https://bishoyisantosh.github.io/daily-programs/2026-12-20/java-euclid-gcd.html) — Find the greatest common divisor with repeated remainders. · [Java source](src/2026-12-20/java-euclid-gcd/Main.java)
+- [Play Exception Handling Lab](https://bishoyisantosh.github.io/daily-programs/2026-12-20/java-safe-division.html) — Explore how a division by zero is handled with try and catch. · [Java source](src/2026-12-20/java-safe-division/Main.java)
+- [Play Shape Method Dispatcher](https://bishoyisantosh.github.io/daily-programs/2026-12-20/java-polymorphic-shapes.html) — See how overridden methods calculate areas through a base class. · [Java source](src/2026-12-20/java-polymorphic-shapes/Main.java)
+
 ## Local use
 
 Open `index.html` in a browser to explore the interactive labs. For a Java example, run `java src/java-parking-fee/Main.java` with Java 11 or newer. Browser outputs simulate the reference rules. Source files contain fixed example inputs.
