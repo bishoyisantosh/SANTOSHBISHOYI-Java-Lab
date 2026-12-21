@@ -26,6 +26,14 @@ Interactive Java learning practicals by Santosh Bishoyi. Change inputs and explo
 - [Play Exception Handling Lab](https://bishoyisantosh.github.io/daily-programs/2026-12-20/java-safe-division.html) — Explore how a division by zero is handled with try and catch. · [Java source](src/2026-12-20/java-safe-division/Main.java)
 - [Play Shape Method Dispatcher](https://bishoyisantosh.github.io/daily-programs/2026-12-20/java-polymorphic-shapes.html) — See how overridden methods calculate areas through a base class. · [Java source](src/2026-12-20/java-polymorphic-shapes/Main.java)
 
+## 21 December 2026
+
+- [Play Encapsulated Budget Box](https://bishoyisantosh.github.io/daily-programs/2026-12-21/java-encapsulated-budget.html) — Protect a balance with a method that rejects overspending. · [Java source](src/2026-12-21/java-encapsulated-budget/Main.java)
+- [Play String Identity Lab](https://bishoyisantosh.github.io/daily-programs/2026-12-21/java-reference-equality.html) — Distinguish reference equality (==) from content equality (.equals). · [Java source](src/2026-12-21/java-reference-equality/Main.java)
+- [Play Parameter Copy Lab](https://bishoyisantosh.github.io/daily-programs/2026-12-21/java-parameter-copy.html) — See how Java passes a primitive value and an array reference by value. · [Java source](src/2026-12-21/java-parameter-copy/Main.java)
+- [Play Unicode Length Explorer](https://bishoyisantosh.github.io/daily-programs/2026-12-21/java-unicode-units.html) — Compare Java UTF-16 code units with Unicode code points. · [Java source](src/2026-12-21/java-unicode-units/Main.java)
+- [Play Finally Execution Trace](https://bishoyisantosh.github.io/daily-programs/2026-12-21/java-finally-trace.html) — Trace the order of try, catch and finally on success or a simulated failure. · [Java source](src/2026-12-21/java-finally-trace/Main.java)
+
 ## Local use
 
 Open `index.html` in a browser to explore the interactive labs. For a Java example, run `java src/java-parking-fee/Main.java` with Java 11 or newer. Browser outputs simulate the reference rules. Source files contain fixed example inputs.
