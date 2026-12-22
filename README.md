@@ -34,6 +34,14 @@ Interactive Java learning practicals by Santosh Bishoyi. Change inputs and explo
 - [Play Unicode Length Explorer](https://bishoyisantosh.github.io/daily-programs/2026-12-21/java-unicode-units.html) — Compare Java UTF-16 code units with Unicode code points. · [Java source](src/2026-12-21/java-unicode-units/Main.java)
 - [Play Finally Execution Trace](https://bishoyisantosh.github.io/daily-programs/2026-12-21/java-finally-trace.html) — Trace the order of try, catch and finally on success or a simulated failure. · [Java source](src/2026-12-21/java-finally-trace/Main.java)
 
+## 22 December 2026
+
+- [Play Defensive Copy Workshop](https://bishoyisantosh.github.io/daily-programs/2026-12-22/java-defensive-copy.html) — Compare a shared array with a cloned array when the original changes. · [Java source](src/2026-12-22/java-defensive-copy/Main.java)
+- [Play Short Circuit Trace](https://bishoyisantosh.github.io/daily-programs/2026-12-22/java-short-circuit.html) — Compare && and & when evaluating two Boolean operations. · [Java source](src/2026-12-22/java-short-circuit/Main.java)
+- [Play Negative Division Lab](https://bishoyisantosh.github.io/daily-programs/2026-12-22/java-floor-division.html) — Compare integer division toward zero with Math.floorDiv for negative values. · [Java source](src/2026-12-22/java-floor-division/Main.java)
+- [Play Literal Split Lab](https://bishoyisantosh.github.io/daily-programs/2026-12-22/java-literal-split.html) — Learn why a dot must be escaped when used as a regular-expression separator. · [Java source](src/2026-12-22/java-literal-split/Main.java)
+- [Play Identifier Format Lab](https://bishoyisantosh.github.io/daily-programs/2026-12-22/java-format-padding.html) — Create fixed-width device identifiers using String.format with zero padding. · [Java source](src/2026-12-22/java-format-padding/Main.java)
+
 ## Local use
 
 Open `index.html` in a browser to explore the interactive labs. For a Java example, run `java src/java-parking-fee/Main.java` with Java 11 or newer. Browser outputs simulate the reference rules. Source files contain fixed example inputs.
