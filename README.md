@@ -42,6 +42,14 @@ Interactive Java learning practicals by Santosh Bishoyi. Change inputs and explo
 - [Play Literal Split Lab](https://bishoyisantosh.github.io/daily-programs/2026-12-22/java-literal-split.html) — Learn why a dot must be escaped when used as a regular-expression separator. · [Java source](src/2026-12-22/java-literal-split/Main.java)
 - [Play Identifier Format Lab](https://bishoyisantosh.github.io/daily-programs/2026-12-22/java-format-padding.html) — Create fixed-width device identifiers using String.format with zero padding. · [Java source](src/2026-12-22/java-format-padding/Main.java)
 
+## 26 December 2026
+
+- [Play Switch Fall-through Trace](https://bishoyisantosh.github.io/daily-programs/2026-12-26/java-switch-fallthrough.html) — Observe how a traditional switch statement continues into the next case when break is omitted. · [Java source](src/2026-12-26/java-switch-fallthrough/Main.java)
+- [Play Undo Stack Explorer](https://bishoyisantosh.github.io/daily-programs/2026-12-26/java-stack-deque.html) — Use ArrayDeque as a last-in, first-out stack to undo fictional drawing steps. · [Java source](src/2026-12-26/java-stack-deque/Main.java)
+- [Play Permission Flag Bench](https://bishoyisantosh.github.io/daily-programs/2026-12-26/java-bitmask-flags.html) — Combine imaginary read, edit and print flags with bitwise OR and test with AND. · [Java source](src/2026-12-26/java-bitmask-flags/Main.java)
+- [Play Integer Overflow Lab](https://bishoyisantosh.github.io/daily-programs/2026-12-26/java-integer-overflow.html) — Compare 32-bit int addition with long addition near the signed integer limit. · [Java source](src/2026-12-26/java-integer-overflow/Main.java)
+- [Play String Builder Revision](https://bishoyisantosh.github.io/daily-programs/2026-12-26/java-builder-replace.html) — Explore StringBuilder.replace using a start-inclusive, end-exclusive range. · [Java source](src/2026-12-26/java-builder-replace/Main.java)
+
 ## Local use
 
 Open `index.html` in a browser to explore the interactive labs. For a Java example, run `java src/java-parking-fee/Main.java` with Java 11 or newer. Browser outputs simulate the reference rules. Source files contain fixed example inputs.
