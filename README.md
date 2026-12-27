@@ -50,6 +50,14 @@ Interactive Java learning practicals by Santosh Bishoyi. Change inputs and explo
 - [Play Integer Overflow Lab](https://bishoyisantosh.github.io/daily-programs/2026-12-26/java-integer-overflow.html) — Compare 32-bit int addition with long addition near the signed integer limit. · [Java source](src/2026-12-26/java-integer-overflow/Main.java)
 - [Play String Builder Revision](https://bishoyisantosh.github.io/daily-programs/2026-12-26/java-builder-replace.html) — Explore StringBuilder.replace using a start-inclusive, end-exclusive range. · [Java source](src/2026-12-26/java-builder-replace/Main.java)
 
+## 27 December 2026
+
+- [Play Calendar Date Planner](https://bishoyisantosh.github.io/daily-programs/2026-12-27/java-localdate-add-days.html) — Use LocalDate.plusDays for dates crossing month and year boundaries. · [Java source](src/2026-12-27/java-localdate-add-days/Main.java)
+- [Play Priority Queue Ticket Desk](https://bishoyisantosh.github.io/daily-programs/2026-12-27/java-priority-queue.html) — Explore a min-priority queue with numeric ticket priorities. · [Java source](src/2026-12-27/java-priority-queue/Main.java)
+- [Play Resource Close Order](https://bishoyisantosh.github.io/daily-programs/2026-12-27/java-resource-close-order.html) — Trace try-with-resources closing two or three fictional resources in reverse declaration order. · [Java source](src/2026-12-27/java-resource-close-order/Main.java)
+- [Play EnumSet Activity Planner](https://bishoyisantosh.github.io/daily-programs/2026-12-27/java-enumset-days.html) — Add and remove enum constants using a type-safe EnumSet. · [Java source](src/2026-12-27/java-enumset-days/Main.java)
+- [Play Comparator Tie-break Sort](https://bishoyisantosh.github.io/daily-programs/2026-12-27/java-comparator-tiebreak.html) — Sort sample devices by score, then by ID to settle tied scores. · [Java source](src/2026-12-27/java-comparator-tiebreak/Main.java)
+
 ## Local use
 
 Open `index.html` in a browser to explore the interactive labs. For a Java example, run `java src/java-parking-fee/Main.java` with Java 11 or newer. Browser outputs simulate the reference rules. Source files contain fixed example inputs.
