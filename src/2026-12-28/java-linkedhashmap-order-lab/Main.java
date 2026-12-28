@@ -1,0 +1,2 @@
+import java.util.*;
+public class Main { public static void main(String[] args) { Map<String,String> rooms = new LinkedHashMap<>(); rooms.put("LAB-1","Open"); rooms.put("LAB-2","Busy"); rooms.put("LAB-3","Closed"); rooms.put("LAB-2","Ready"); System.out.println(rooms); } }
