@@ -1,0 +1,2 @@
+import java.util.*;
+public class Main { public static void main(String[] args) { Optional<String> student = Optional.ofNullable(""); System.out.println(student.orElse("Guest Student")); Optional<String> named = Optional.of("Aarav"); System.out.println(named.orElse("Guest Student")); } }
