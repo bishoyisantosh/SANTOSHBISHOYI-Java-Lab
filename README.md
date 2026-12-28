@@ -61,3 +61,12 @@ Interactive Java learning practicals by Santosh Bishoyi. Change inputs and explo
 ## Local use
 
 Open `index.html` in a browser to explore the interactive labs. For a Java example, run `java src/java-parking-fee/Main.java` with Java 11 or newer. Browser outputs simulate the reference rules. Source files contain fixed example inputs.
+
+
+## 28 December 2026
+
+- [Play BigDecimal Rounding Desk](https://bishoyisantosh.github.io/daily-programs/2026-12-28/java-bigdecimal-rounding-desk.html) — Compare BigDecimal HALF_UP and HALF_EVEN. Browser simulation. [Java source](src/2026-12-28/java-bigdecimal-rounding-desk/Main.java)
+- [Play TreeSet Range Finder](https://bishoyisantosh.github.io/daily-programs/2026-12-28/java-treeset-range-finder.html) — Explore sorted unique values and tailSet ranges. Browser simulation. [Java source](src/2026-12-28/java-treeset-range-finder/Main.java)
+- [Play LinkedHashMap Order Lab](https://bishoyisantosh.github.io/daily-programs/2026-12-28/java-linkedhashmap-order-lab.html) — Observe insertion order when a mapped value changes. Browser simulation. [Java source](src/2026-12-28/java-linkedhashmap-order-lab/Main.java)
+- [Play Optional Fallback Workshop](https://bishoyisantosh.github.io/daily-programs/2026-12-28/java-optional-fallback-workshop.html) — Use Optional.orElse for an empty fallback. Browser simulation. [Java source](src/2026-12-28/java-optional-fallback-workshop/Main.java)
+- [Play Path Normalize Workshop](https://bishoyisantosh.github.io/daily-programs/2026-12-28/java-path-normalize-workshop.html) — Normalize redundant segments with java.nio.file.Path. Browser simulation. [Java source](src/2026-12-28/java-path-normalize-workshop/Main.java)
