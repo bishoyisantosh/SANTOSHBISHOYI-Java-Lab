@@ -1,0 +1,2 @@
+import java.util.*;
+public class Main { public static void main(String[] args) { TreeSet<Integer> scores = new TreeSet<>(List.of(12,20,20,25,31,40,48)); System.out.println("Unique sorted: " + scores); System.out.println("From 20: " + scores.tailSet(20, true)); } }
