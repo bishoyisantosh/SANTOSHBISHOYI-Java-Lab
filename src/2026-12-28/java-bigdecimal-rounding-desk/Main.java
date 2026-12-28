@@ -1,0 +1,2 @@
+import java.math.*;
+public class Main { public static void main(String[] args) { BigDecimal amount = new BigDecimal("12.345"); System.out.println("HALF_UP: " + amount.setScale(2, RoundingMode.HALF_UP)); System.out.println("HALF_EVEN: " + amount.setScale(2, RoundingMode.HALF_EVEN)); } }
