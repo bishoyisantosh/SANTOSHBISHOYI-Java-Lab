@@ -70,3 +70,12 @@ Open `index.html` in a browser to explore the interactive labs. For a Java examp
 - [Play LinkedHashMap Order Lab](https://bishoyisantosh.github.io/daily-programs/2026-12-28/java-linkedhashmap-order-lab.html) — Observe insertion order when a mapped value changes. Browser simulation. [Java source](src/2026-12-28/java-linkedhashmap-order-lab/Main.java)
 - [Play Optional Fallback Workshop](https://bishoyisantosh.github.io/daily-programs/2026-12-28/java-optional-fallback-workshop.html) — Use Optional.orElse for an empty fallback. Browser simulation. [Java source](src/2026-12-28/java-optional-fallback-workshop/Main.java)
 - [Play Path Normalize Workshop](https://bishoyisantosh.github.io/daily-programs/2026-12-28/java-path-normalize-workshop.html) — Normalize redundant segments with java.nio.file.Path. Browser simulation. [Java source](src/2026-12-28/java-path-normalize-workshop/Main.java)
+
+
+## 29 December 2026
+
+- [Play Regex Named Group Lab](https://bishoyisantosh.github.io/daily-programs/2026-12-29/java-regex-named-group-lab.html) — Parse asset labels with named capture groups. Browser simulation. [Runnable Java source](src/2026-12-29/java-regex-named-group-lab/Main.java)
+- [Play Stream GroupingBy Lab](https://bishoyisantosh.github.io/daily-programs/2026-12-29/java-stream-groupingby-lab.html) — Group devices by status with Collectors.groupingBy. Browser simulation. [Runnable Java source](src/2026-12-29/java-stream-groupingby-lab/Main.java)
+- [Play Duration Shift Planner](https://bishoyisantosh.github.io/daily-programs/2026-12-29/java-duration-shift-planner.html) — Calculate elapsed minutes using java.time.Duration. Browser simulation. [Runnable Java source](src/2026-12-29/java-duration-shift-planner/Main.java)
+- [Play BigInteger GCD Workbench](https://bishoyisantosh.github.io/daily-programs/2026-12-29/java-biginteger-gcd-workbench.html) — Find the greatest common divisor of large integers. Browser simulation. [Runnable Java source](src/2026-12-29/java-biginteger-gcd-workbench/Main.java)
+- [Play Locale Collator Name Sort](https://bishoyisantosh.github.io/daily-programs/2026-12-29/java-collator-name-sort.html) — Explore locale-aware name sorting with java.text.Collator. Browser simulation. [Runnable Java source](src/2026-12-29/java-collator-name-sort/Main.java)
