@@ -1,0 +1,2 @@
+import java.util.*; import java.util.stream.Collectors;
+public class Main { record Device(String name,String status) {} public static void main(String[] args) { var devices=List.of(new Device("Projector","Ready"),new Device("Router","Repair"),new Device("Laptop","Ready"),new Device("Printer","Repair")); var groups=devices.stream().collect(Collectors.groupingBy(Device::status)); groups.forEach((k,v)->System.out.println(k+": "+v.stream().map(Device::name).collect(Collectors.joining(", ")))); } }
