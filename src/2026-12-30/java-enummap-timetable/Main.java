@@ -1,0 +1,1 @@
+import java.util.*; public class Main { enum Day{MONDAY,TUESDAY,WEDNESDAY,THURSDAY,FRIDAY} public static void main(String[]x){EnumMap<Day,String> m=new EnumMap<>(Day.class);m.put(Day.MONDAY,"Computer");m.put(Day.WEDNESDAY,"Maths");m.forEach((d,s)->System.out.println(d+" -> "+s));}}

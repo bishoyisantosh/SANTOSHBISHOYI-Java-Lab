@@ -1,0 +1,1 @@
+import java.math.*; public class Main {public static void main(String[]x){BigDecimal a=new BigDecimal("22"),b=new BigDecimal("7");for(int p:new int[]{4,8})System.out.println(a.divide(b,new MathContext(p,RoundingMode.HALF_UP)));}}

@@ -1,0 +1,1 @@
+import java.util.*; public class Main {public static void main(String[]x){List<String> a=new ArrayList<>(List.of("report:done","backup:pending","print:done"));a.removeIf(s->s.endsWith(":done"));System.out.println(a);}}

@@ -1,0 +1,1 @@
+import java.nio.file.*;import java.util.*; public class Main {public static void main(String[]x){List.of("notes.txt","marks.xlsx","photo.png","report.txt").stream().map(Path::of).filter(p->p.toString().endsWith(".txt")).forEach(System.out::println);}}

@@ -79,3 +79,11 @@ Open `index.html` in a browser to explore the interactive labs. For a Java examp
 - [Play Duration Shift Planner](https://bishoyisantosh.github.io/daily-programs/2026-12-29/java-duration-shift-planner.html) — Calculate elapsed minutes using java.time.Duration. Browser simulation. [Runnable Java source](src/2026-12-29/java-duration-shift-planner/Main.java)
 - [Play BigInteger GCD Workbench](https://bishoyisantosh.github.io/daily-programs/2026-12-29/java-biginteger-gcd-workbench.html) — Find the greatest common divisor of large integers. Browser simulation. [Runnable Java source](src/2026-12-29/java-biginteger-gcd-workbench/Main.java)
 - [Play Locale Collator Name Sort](https://bishoyisantosh.github.io/daily-programs/2026-12-29/java-collator-name-sort.html) — Explore locale-aware name sorting with java.text.Collator. Browser simulation. [Runnable Java source](src/2026-12-29/java-collator-name-sort/Main.java)
+
+
+## 30 December 2026
+- [Play EnumMap Timetable Organizer](https://bishoyisantosh.github.io/daily-programs/2026-12-30/java-enummap-timetable.html) — Map weekday enum keys to classroom periods. Browser simulation. [Java source](src/2026-12-30/java-enummap-timetable/Main.java)
+- [Play StringJoiner CSV Composer](https://bishoyisantosh.github.io/daily-programs/2026-12-30/java-stringjoiner-csv.html) — Build a delimited record with prefix and suffix. Browser simulation. [Java source](src/2026-12-30/java-stringjoiner-csv/Main.java)
+- [Play ArrayList RemoveIf Filter](https://bishoyisantosh.github.io/daily-programs/2026-12-30/java-arraylist-removeif.html) — Remove completed tasks safely from an ArrayList. Browser simulation. [Java source](src/2026-12-30/java-arraylist-removeif/Main.java)
+- [Play MathContext Precision Lab](https://bishoyisantosh.github.io/daily-programs/2026-12-30/java-mathcontext-precision.html) — Compare decimal division at two significant-digit precisions. Browser simulation. [Java source](src/2026-12-30/java-mathcontext-precision/Main.java)
+- [Play Files Extension Finder](https://bishoyisantosh.github.io/daily-programs/2026-12-30/java-files-extension-filter.html) — Filter sample paths by file extension. Browser simulation. [Java source](src/2026-12-30/java-files-extension-filter/Main.java)

@@ -1,0 +1,1 @@
+import java.util.*; public class Main {public static void main(String[]x){StringJoiner j=new StringJoiner(",","[","]");for(String s:List.of("Santosh","MIS","Surat"))j.add(s);System.out.println(j);}}
