@@ -1,0 +1,1 @@
+import java.util.concurrent.*; public class Main{public static void main(String[]x){var f=CompletableFuture.supplyAsync(()->5).thenApply(n->n+3).thenApply(n->n*2);System.out.println(f.join());}}
