@@ -87,3 +87,11 @@ Open `index.html` in a browser to explore the interactive labs. For a Java examp
 - [Play ArrayList RemoveIf Filter](https://bishoyisantosh.github.io/daily-programs/2026-12-30/java-arraylist-removeif.html) — Remove completed tasks safely from an ArrayList. Browser simulation. [Java source](src/2026-12-30/java-arraylist-removeif/Main.java)
 - [Play MathContext Precision Lab](https://bishoyisantosh.github.io/daily-programs/2026-12-30/java-mathcontext-precision.html) — Compare decimal division at two significant-digit precisions. Browser simulation. [Java source](src/2026-12-30/java-mathcontext-precision/Main.java)
 - [Play Files Extension Finder](https://bishoyisantosh.github.io/daily-programs/2026-12-30/java-files-extension-filter.html) — Filter sample paths by file extension. Browser simulation. [Java source](src/2026-12-30/java-files-extension-filter/Main.java)
+
+## 31 December 2026
+
+- [Play Record Equality Inspector](https://bishoyisantosh.github.io/daily-programs/2026-12-31/java-record-equality-inspector.html) — Compare record value equality and matching hash codes. Browser simulation. [Runnable Java source](src/2026-12-31/java-record-equality-inspector/Main.java)
+- [Play Sealed Shape Dispatch Lab](https://bishoyisantosh.github.io/daily-programs/2026-12-31/java-sealed-shape-dispatch.html) — Dispatch sealed shape types and calculate their areas. Browser simulation. [Runnable Java source](src/2026-12-31/java-sealed-shape-dispatch/Main.java)
+- [Play CompletableFuture Pipeline Desk](https://bishoyisantosh.github.io/daily-programs/2026-12-31/java-completablefuture-pipeline.html) — Trace a staged asynchronous value pipeline. Browser simulation. [Runnable Java source](src/2026-12-31/java-completablefuture-pipeline/Main.java)
+- [Play BitSet Seat Allocation](https://bishoyisantosh.github.io/daily-programs/2026-12-31/java-bitset-seat-allocation.html) — Reserve and release numbered seats with a bitset model. Browser simulation. [Runnable Java source](src/2026-12-31/java-bitset-seat-allocation/Main.java)
+- [Play NavigableMap Range Report](https://bishoyisantosh.github.io/daily-programs/2026-12-31/java-navigablemap-range-report.html) — Explore inclusive and exclusive sorted-map range queries. Browser simulation. [Runnable Java source](src/2026-12-31/java-navigablemap-range-report/Main.java)
