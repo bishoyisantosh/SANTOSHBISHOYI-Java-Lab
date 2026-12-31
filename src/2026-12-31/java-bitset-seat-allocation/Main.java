@@ -1,0 +1,1 @@
+import java.util.*; public class Main{public static void main(String[]x){BitSet b=new BitSet(32);b.set(6);b.set(10);b.set(14);System.out.println(b);b.clear(10);System.out.println("after release="+b);}}
