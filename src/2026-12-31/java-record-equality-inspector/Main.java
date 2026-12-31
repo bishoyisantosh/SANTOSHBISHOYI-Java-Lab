@@ -1,0 +1,1 @@
+record Device(String name,int room){} public class Main{public static void main(String[]x){var a=new Device("Lab",2);var b=new Device("Lab",2);System.out.println("equals="+a.equals(b));System.out.println("hashes equal="+(a.hashCode()==b.hashCode()));}}
