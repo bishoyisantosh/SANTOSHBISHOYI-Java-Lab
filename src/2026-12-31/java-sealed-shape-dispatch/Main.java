@@ -1,0 +1,1 @@
+sealed interface Shape permits Circle,Square{double area();} record Circle(double r)implements Shape{public double area(){return Math.PI*r*r;}} record Square(double s)implements Shape{public double area(){return s*s;}} public class Main{public static void main(String[]x){Shape[] a={new Circle(3),new Square(4)};for(Shape s:a)System.out.printf("%.2f%n",s.area());}}
