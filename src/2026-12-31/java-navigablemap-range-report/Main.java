@@ -1,0 +1,1 @@
+import java.util.*; public class Main{public static void main(String[]x){NavigableMap<Integer,String> m=new TreeMap<>();m.put(10,"A");m.put(20,"B");m.put(30,"C");System.out.println(m.tailMap(20,true));System.out.println(m.tailMap(20,false));}}
