@@ -95,3 +95,12 @@ Open `index.html` in a browser to explore the interactive labs. For a Java examp
 - [Play CompletableFuture Pipeline Desk](https://bishoyisantosh.github.io/daily-programs/2026-12-31/java-completablefuture-pipeline.html) — Trace a staged asynchronous value pipeline. Browser simulation. [Runnable Java source](src/2026-12-31/java-completablefuture-pipeline/Main.java)
 - [Play BitSet Seat Allocation](https://bishoyisantosh.github.io/daily-programs/2026-12-31/java-bitset-seat-allocation.html) — Reserve and release numbered seats with a bitset model. Browser simulation. [Runnable Java source](src/2026-12-31/java-bitset-seat-allocation/Main.java)
 - [Play NavigableMap Range Report](https://bishoyisantosh.github.io/daily-programs/2026-12-31/java-navigablemap-range-report.html) — Explore inclusive and exclusive sorted-map range queries. Browser simulation. [Runnable Java source](src/2026-12-31/java-navigablemap-range-report/Main.java)
+
+
+## 1 January 2027
+
+- [Play TreeMap Neighbor Lookup](https://bishoyisantosh.github.io/daily-programs/2027-01-01/java-treemap-neighbor-lookup.html) — Explore floorEntry and ceilingEntry in a sorted map. Browser simulation. [Java source](src/2027-01-01/treemap-neighbor-lookup.java)
+- [Play BitSet Capacity Tracker](https://bishoyisantosh.github.io/daily-programs/2027-01-01/java-bitset-capacity-tracker.html) — Count occupied and free seats using bit flags. Browser simulation. [Java source](src/2027-01-01/bitset-capacity-tracker.java)
+- [Play StringJoiner Report Builder](https://bishoyisantosh.github.io/daily-programs/2027-01-01/java-stringjoiner-report-builder.html) — Build a delimited report with prefix and suffix. Browser simulation. [Java source](src/2027-01-01/stringjoiner-report-builder.java)
+- [Play Null-safe Comparator Sort](https://bishoyisantosh.github.io/daily-programs/2027-01-01/java-nullsafe-comparator-sort.html) — Sort labels case-insensitively with nulls last. Browser simulation. [Java source](src/2027-01-01/nullsafe-comparator-sort.java)
+- [Play Period Date Difference Lab](https://bishoyisantosh.github.io/daily-programs/2027-01-01/java-period-date-difference-lab.html) — Calculate calendar date differences with Period. Browser simulation. [Java source](src/2027-01-01/period-date-difference-lab.java)
