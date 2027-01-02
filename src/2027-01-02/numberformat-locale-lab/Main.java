@@ -1,0 +1,1 @@
+import java.text.NumberFormat;import java.util.*;public class Main{public static void main(String[]a){double n=a.length==0?1234567.89:Double.parseDouble(a[0]);for(Locale l:List.of(Locale.forLanguageTag("en-IN"),Locale.US,Locale.GERMANY))System.out.println(l+": "+NumberFormat.getCurrencyInstance(l).format(n));}}

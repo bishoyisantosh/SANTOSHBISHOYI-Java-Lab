@@ -1,0 +1,1 @@
+public class Main{public static void main(String[]a){String s=a.length==0?"કમ્પ્યુટર":String.join(" ",a);s.codePoints().forEach(cp->System.out.printf("U+%04X %s%n",cp,new String(Character.toChars(cp))));System.out.println("Code points="+s.codePointCount(0,s.length())+", UTF-16 units="+s.length());}}

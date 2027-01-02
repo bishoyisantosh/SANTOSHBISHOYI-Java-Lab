@@ -104,3 +104,12 @@ Open `index.html` in a browser to explore the interactive labs. For a Java examp
 - [Play StringJoiner Report Builder](https://bishoyisantosh.github.io/daily-programs/2027-01-01/java-stringjoiner-report-builder.html) — Build a delimited report with prefix and suffix. Browser simulation. [Java source](src/2027-01-01/stringjoiner-report-builder.java)
 - [Play Null-safe Comparator Sort](https://bishoyisantosh.github.io/daily-programs/2027-01-01/java-nullsafe-comparator-sort.html) — Sort labels case-insensitively with nulls last. Browser simulation. [Java source](src/2027-01-01/nullsafe-comparator-sort.java)
 - [Play Period Date Difference Lab](https://bishoyisantosh.github.io/daily-programs/2027-01-01/java-period-date-difference-lab.html) — Calculate calendar date differences with Period. Browser simulation. [Java source](src/2027-01-01/period-date-difference-lab.java)
+
+
+## 2 January 2027
+
+- [Play CRC32 Checksum Lab](https://bishoyisantosh.github.io/daily-programs/2027-01-02/crc32-checksum-lab.html) — Calculate a CRC32 checksum for text and compare input changes. Browser simulation. [Runnable Java source](src/2027-01-02/crc32-checksum-lab/Main.java)
+- [Play Unicode Code Point Explorer](https://bishoyisantosh.github.io/daily-programs/2027-01-02/unicode-codepoint-explorer.html) — Inspect Unicode code points and UTF-16 code units. Browser simulation. [Runnable Java source](src/2027-01-02/unicode-codepoint-explorer/Main.java)
+- [Play IntStream Partition Lab](https://bishoyisantosh.github.io/daily-programs/2027-01-02/intstream-partition-lab.html) — Separate integer values into even and odd groups. Browser simulation. [Runnable Java source](src/2027-01-02/intstream-partition-lab/Main.java)
+- [Play DayOfWeek Calendar Lab](https://bishoyisantosh.github.io/daily-programs/2027-01-02/dayofweek-calendar-lab.html) — Find the weekday and weekend status of a date. Browser simulation. [Runnable Java source](src/2027-01-02/dayofweek-calendar-lab/Main.java)
+- [Play NumberFormat Locale Lab](https://bishoyisantosh.github.io/daily-programs/2027-01-02/numberformat-locale-lab.html) — Format one number using three locale conventions. Browser simulation. [Runnable Java source](src/2027-01-02/numberformat-locale-lab/Main.java)

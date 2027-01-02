@@ -1,0 +1,1 @@
+import java.time.*;public class Main{public static void main(String[]a){LocalDate d=LocalDate.parse(a.length==0?"2027-01-02":a[0]);DayOfWeek w=d.getDayOfWeek();System.out.println(d+" is "+w);System.out.println("Weekend: "+(w==DayOfWeek.SATURDAY||w==DayOfWeek.SUNDAY));}}

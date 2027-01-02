@@ -1,0 +1,1 @@
+import java.util.*;public class Main{public static void main(String[]a){List<Integer> n=(a.length==0?List.of(3,8,11,14,21,24):Arrays.stream(a).map(Integer::parseInt).toList());System.out.println("Even: "+n.stream().filter(x->x%2==0).toList());System.out.println("Odd: "+n.stream().filter(x->x%2!=0).toList());}}

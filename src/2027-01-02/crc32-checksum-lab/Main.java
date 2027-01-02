@@ -1,0 +1,1 @@
+import java.nio.charset.StandardCharsets;import java.util.zip.CRC32;public class Main{public static void main(String[]a){String s=a.length==0?"SANTOSH":String.join(" ",a);CRC32 c=new CRC32();c.update(s.getBytes(StandardCharsets.UTF_8));System.out.printf("%08X%n",c.getValue());}}
